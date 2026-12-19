@@ -6,9 +6,9 @@
     "notes": "In-app updates: version check, Update now / Later pop-up, background download; workflow publishes each build and notifies users"
   },
   "reload": {
-    "code": 10,
+    "code": 11,
     "name": "1.1.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v10/Reload.apk",
-    "notes": "In-app updates: version check, Update now / Later pop-up, background download; workflow publishes each build and notifies users"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v11/Reload.apk",
+    "notes": "Updater: check on every open and notification tap, manual check from Settings, version info"
   }
 }
