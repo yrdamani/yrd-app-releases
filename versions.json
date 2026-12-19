@@ -1,9 +1,9 @@
 {
   "reo-ai": {
-    "code": 15,
+    "code": 16,
     "name": "1.0.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v15/Reo-AI.apk",
-    "notes": "Updater: check on every open and notification tap, manual check from Settings, version info"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v16/Reo-AI.apk",
+    "notes": "Native speech-to-text bridge and microphone permission"
   },
   "reload": {
     "code": 11,
