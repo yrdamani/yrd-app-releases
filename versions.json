@@ -1,0 +1,8 @@
+{
+  "reo-ai": {
+    "code": 14,
+    "name": "1.0.0",
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v14/Reo-AI.apk",
+    "notes": "In-app updates: version check, Update now / Later pop-up, background download; workflow publishes each build and notifies users"
+  }
+}
