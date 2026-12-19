@@ -1,9 +1,9 @@
 {
   "reo-ai": {
-    "code": 17,
+    "code": 18,
     "name": "1.0.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v17/Reo-AI.apk",
-    "notes": "Native text-to-speech bridge for read aloud"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v18/Reo-AI.apk",
+    "notes": "Reo AI launcher icon: smaller logo like the installed web app"
   },
   "reload": {
     "code": 11,
