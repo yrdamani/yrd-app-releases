@@ -6,9 +6,9 @@
     "notes": "Continuous speech input; male text-to-speech voice"
   },
   "reload": {
-    "code": 11,
+    "code": 12,
     "name": "1.1.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v11/Reload.apk",
-    "notes": "Updater: check on every open and notification tap, manual check from Settings, version info"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v12/Reload.apk",
+    "notes": "Update pop-up says Glitch fixes only"
   }
 }
