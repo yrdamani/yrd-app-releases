@@ -1,9 +1,9 @@
 {
   "reo-ai": {
-    "code": 19,
+    "code": 20,
     "name": "1.0.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v19/Reo-AI.apk",
-    "notes": "Continuous speech input; male text-to-speech voice"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v20/Reo-AI.apk",
+    "notes": "Update pop-up says Glitch fixes only"
   },
   "reload": {
     "code": 12,
