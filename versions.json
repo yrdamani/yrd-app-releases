@@ -1,9 +1,9 @@
 {
   "reo-ai": {
-    "code": 20,
+    "code": 21,
     "name": "1.0.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v20/Reo-AI.apk",
-    "notes": "Update pop-up says Glitch fixes only"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v21/Reo-AI.apk",
+    "notes": "Reo AI update pop-up: no what's new line, just the download permission"
   },
   "reload": {
     "code": 14,
