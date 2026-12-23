@@ -6,9 +6,9 @@
     "notes": "Update pop-up says Glitch fixes only"
   },
   "reload": {
-    "code": 12,
+    "code": 14,
     "name": "1.1.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v12/Reload.apk",
-    "notes": "Update pop-up says Glitch fixes only"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v14/Reload.apk",
+    "notes": "Raise minSdk to 26 (required by Health Connect library)"
   }
 }
