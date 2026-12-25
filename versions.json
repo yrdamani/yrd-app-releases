@@ -10,5 +10,11 @@
     "name": "1.1.0",
     "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v14/Reload.apk",
     "notes": "Raise minSdk to 26 (required by Health Connect library)"
+  },
+  "synapse": {
+    "code": 12,
+    "name": "1.0.12",
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/synapse-v12/Synapse.apk",
+    "notes": "Wire OneSignal App ID 314648ae-48fb-457a-8587-40d289bdd566 for release notifications"
   }
 }
