@@ -12,9 +12,9 @@
     "notes": "Raise minSdk to 26 (required by Health Connect library)"
   },
   "synapse": {
-    "code": 16,
-    "name": "1.0.16",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/synapse-v16/Synapse.apk",
-    "notes": "Wire native Android Credential Manager 1-tap Google Sign-In - app/src/main/java/com/yrdcoaching/synapselms/MainActivity.kt"
+    "code": 17,
+    "name": "1.0.17",
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/synapse-v17/Synapse.apk",
+    "notes": "Simplify update popup to version and Glitch fixes only"
   }
 }
