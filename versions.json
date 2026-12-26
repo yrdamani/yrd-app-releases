@@ -12,9 +12,9 @@
     "notes": "Raise minSdk to 26 (required by Health Connect library)"
   },
   "synapse": {
-    "code": 17,
-    "name": "1.0.17",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/synapse-v17/Synapse.apk",
-    "notes": "Simplify update popup to version and Glitch fixes only"
+    "code": 18,
+    "name": "1.0.18",
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/synapse-v18/Synapse.apk",
+    "notes": "Fix NoCredentialException with GetSignInWithGoogleOption fallback [notify]"
   }
 }
