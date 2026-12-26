@@ -12,9 +12,9 @@
     "notes": "Raise minSdk to 26 (required by Health Connect library)"
   },
   "synapse": {
-    "code": 13,
-    "name": "1.0.13",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/synapse-v13/Synapse.apk",
-    "notes": "Save Google Web Client ID and OneSignal App ID in strings.xml"
+    "code": 15,
+    "name": "1.0.15",
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/synapse-v15/Synapse.apk",
+    "notes": "Wire native Android Credential Manager 1-tap Google Sign-In - app/build.gradle.kts"
   }
 }
