@@ -6,10 +6,10 @@
     "notes": "Reo AI update pop-up: no what's new line, just the download permission"
   },
   "reload": {
-    "code": 14,
+    "code": 16,
     "name": "1.1.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v14/Reload.apk",
-    "notes": "Raise minSdk to 26 (required by Health Connect library)"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v16/Reload.apk",
+    "notes": "Fix VO2 max property name"
   },
   "synapse": {
     "code": 18,
