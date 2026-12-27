@@ -6,10 +6,10 @@
     "notes": "Reo AI update pop-up: no what's new line, just the download permission"
   },
   "reload": {
-    "code": 16,
+    "code": 18,
     "name": "1.1.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v16/Reload.apk",
-    "notes": "Fix VO2 max property name"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v18/Reload.apk",
+    "notes": "Fix widget resource files"
   },
   "synapse": {
     "code": 18,
