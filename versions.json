@@ -6,10 +6,10 @@
     "notes": "Reo AI update pop-up: no what's new line, just the download permission"
   },
   "reload": {
-    "code": 19,
+    "code": 20,
     "name": "1.1.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v19/Reload.apk",
-    "notes": "Resizable widgets with icons, 7 new widgets"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v20/Reload.apk",
+    "notes": "Microphone and camera permission for the web app"
   },
   "synapse": {
     "code": 18,
