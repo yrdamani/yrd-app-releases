@@ -12,9 +12,9 @@
     "notes": "Notification categories with Android channels"
   },
   "synapse": {
-    "code": 18,
-    "name": "1.0.18",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/synapse-v18/Synapse.apk",
-    "notes": "Fix NoCredentialException with GetSignInWithGoogleOption fallback [notify]"
+    "code": 19,
+    "name": "1.0.19",
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/synapse-v19/Synapse.apk",
+    "notes": "Switch google_web_client_id to Synapselms-vercel project (28465026168) [notify]"
   }
 }
