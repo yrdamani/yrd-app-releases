@@ -6,10 +6,10 @@
     "notes": "Reo AI update pop-up: no what's new line, just the download permission"
   },
   "reload": {
-    "code": 21,
+    "code": 22,
     "name": "1.1.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v21/Reload.apk",
-    "notes": "Notification categories with Android channels"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v22/Reload.apk",
+    "notes": "Voice note player, share cards, PR board, rest beep, scan in Meals, widgets, legal pages"
   },
   "synapse": {
     "code": 19,
