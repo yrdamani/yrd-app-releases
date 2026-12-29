@@ -1,9 +1,9 @@
 {
   "reo-ai": {
-    "code": 22,
+    "code": 23,
     "name": "1.0.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v22/Reo-AI.apk",
-    "notes": "Reo Android: one-shot speech recognition with error codes"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reo-ai-v23/Reo-AI.apk",
+    "notes": "Reo Android: microphone permission for in-page voice listening"
   },
   "reload": {
     "code": 23,
