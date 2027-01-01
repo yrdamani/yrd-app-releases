@@ -6,10 +6,10 @@
     "notes": "Reo Android: microphone permission for in-page voice listening"
   },
   "reload": {
-    "code": 23,
+    "code": 24,
     "name": "1.1.0",
-    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v23/Reload.apk",
-    "notes": "Widgets: centred content, round icon badge, even padding"
+    "url": "https://github.com/yrdamani/yrd-app-releases/releases/download/reload-v24/Reload.apk",
+    "notes": "Take photo in the WebView now opens the camera (asks for camera permission, saves the shot, hands it to the page)"
   },
   "synapse": {
     "code": 19,
